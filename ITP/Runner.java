@@ -15,7 +15,7 @@ public class Runner
       //World.setDelay(50);
       World.readWorld("worlds", "firstworld.kwld");
       myrobot = new ITPRobot(1,1,Directions.North,1);
-      //builder = new WorldBuilder(true);
+      // builder = new WorldBuilder(true);
       World.setVisible(true);
       
       myrobot.turnLeft();
